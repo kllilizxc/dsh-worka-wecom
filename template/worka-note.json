@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 2,
+  "version": "0.1.0",
+  "name": "企业微信 (WeCom)",
+  "scenarios": "查看已授权的企业微信应用事件与会话摘要，按来源证据追加待办。",
+  "icon": { "type": "emoji", "value": "💬" },
+  "files": ["model.ts", "actions.ts", "view.tsx", "compact.tsx", "expanded.tsx", "preview.json"]
+}

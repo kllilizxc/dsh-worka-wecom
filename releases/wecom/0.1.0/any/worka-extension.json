@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "packageName": "dsh-worka-wecom",
+  "version": "0.1.0",
+  "entry": "dist/index.js",
+  "capabilities": [
+    "wecom"
+  ],
+  "files": {
+    ".gitattributes": "d6504560a89539dfc9e0a7d9d0b37e48d526efd4b5d52f12d836704ba5545256",
+    ".gitignore": "e2656d20332bae416461a0f897fa0b2b0873361be96acc464fcb184feaa7c2df",
+    "README.md": "084cb9456a6bff6f55d2b653b7dae0585b93da787cdc30a10ec8d594a405c5dc",
+    "cordis.patch.yml": "8c38b8644654262d61b190edc6fab6a53eb0ca286955a509bd2e82645d7e571f",
+    "dist/index.js": "839ddb50515b0e14ec90028b18965624b7edcc75ef7668ae50251a22e096bf4d",
+    "package.json": "3acfb2a6df418297b9ded205c61f5a939046ec8fe221376c35f0e9d444f34ae9"
+  },
+  "dataVersion": 1,
+  "integrity": "sha256-a8ab2bbb7cf3676948cd87e6c8e29e8c6f26d4a44b97bb3e556d989803aaa4e7"
+}

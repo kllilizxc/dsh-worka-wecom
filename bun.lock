@@ -1,0 +1,13 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "dsh-worka-wecom",
+      "peerDependencies": {
+        "@realiz3r/worka": ">=0.3.48 <0.4.0",
+      },
+    },
+  },
+  "packages": {}
+}

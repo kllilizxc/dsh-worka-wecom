@@ -1,0 +1,85 @@
+{
+  "now": "2026-11-29T04:00:00.000Z",
+  "documents": [
+    {
+      "collection": "messages",
+      "id": "demo:project-1",
+      "value": {
+        "key": "demo:project-1",
+        "room": "纸鸢项目群",
+        "sender": "云舟",
+        "time": 1795923900000,
+        "text": "@小岚 请催办纸鸢试运行的上线审批，审批单 ZY-17。",
+        "source": "demo",
+        "category": "mention",
+        "issue": "ZY-17",
+        "demo": true,
+        "sourceId": "project-1"
+      }
+    },
+    {
+      "collection": "messages",
+      "id": "demo:project-2",
+      "value": {
+        "key": "demo:project-2",
+        "room": "纸鸢项目群",
+        "sender": "云舟",
+        "time": 1795924020000,
+        "text": "ZY-17 补充：复核已完成，审批请在周五前确认。",
+        "source": "demo",
+        "category": "context",
+        "issue": "ZY-17",
+        "demo": true,
+        "sourceId": "project-2"
+      }
+    },
+    {
+      "collection": "messages",
+      "id": "demo:customer-1",
+      "value": {
+        "key": "demo:customer-1",
+        "room": "白鹭客户群",
+        "sender": "林岚",
+        "time": 1795924050000,
+        "text": "请跟进白鹭验收页无法提交的问题，工单 BL-04。",
+        "source": "demo",
+        "category": "request",
+        "issue": "BL-04",
+        "demo": true,
+        "sourceId": "customer-1"
+      }
+    },
+    {
+      "collection": "messages",
+      "id": "demo:customer-2",
+      "value": {
+        "key": "demo:customer-2",
+        "room": "白鹭客户群",
+        "sender": "林岚",
+        "time": 1795924100000,
+        "text": "BL-04 补发报错：点击提交后提示 E17，重新登录后仍可复现。",
+        "source": "demo",
+        "category": "context",
+        "issue": "BL-04",
+        "demo": true,
+        "sourceId": "customer-2"
+      }
+    },
+    {
+      "collection": "messages",
+      "id": "demo:business-1",
+      "value": {
+        "key": "demo:business-1",
+        "room": "栖木商务协作群",
+        "sender": "许禾",
+        "time": 1795924101000,
+        "text": "订单 QM-31 的交期改到下周一，请同步确认新的备货计划。",
+        "source": "demo",
+        "category": "request",
+        "issue": "QM-31",
+        "demo": true,
+        "sourceId": "business-1"
+      }
+    }
+  ]
+}

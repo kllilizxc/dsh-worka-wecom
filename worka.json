@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "dsh-worka-wecom",
+  "title": "企业微信 (WeCom)",
+  "status": "ready",
+  "compatibility": {
+    "worka": ">=0.3.48 <0.4.0"
+  },
+  "backend": {
+    "packageName": "dsh-worka-wecom",
+    "build": true
+  },
+  "capabilities": [
+    "wecom"
+  ],
+  "files": [
+    "template/worka-note.json",
+    "template/model.ts",
+    "template/actions.ts",
+    "template/view.tsx",
+    "template/compact.tsx",
+    "template/expanded.tsx",
+    "template/preview.json"
+  ],
+  "requirements": [
+    "Node 24+。默认只读，在便笺内按接收方式遮蔽填写凭据并自动保存为本机 0600 独立文件。"
+  ],
+  "verification": [
+    "在连接器目录运行 bun test，再核对 Worka 的待办连线回执。"
+  ],
+  "icon": {
+    "type": "emoji",
+    "value": "💬"
+  }
+}
