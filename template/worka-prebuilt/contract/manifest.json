@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "codeVersion": "0.1.0",
+  "status": "missing",
+  "files": [
+    "references/api.d.ts",
+    "references/types/actions.d.ts",
+    "references/types/compact.d.ts",
+    "references/types/expanded.d.ts",
+    "references/types/follow-up.d.ts",
+    "references/types/model.d.ts",
+    "references/types/view.d.ts"
+  ],
+  "diagnostics": [
+    "No valid published SKILL.md"
+  ],
+  "typeErrors": [
+    "compact.tsx:8:23: error TS18048: 'data' is possibly 'undefined'.",
+    "expanded.tsx:2:23: error TS2307: Cannot find module '@/components/ui/input' or its corresponding type declarations.",
+    "expanded.tsx:3:23: error TS2307: Cannot find module '@/components/ui/label' or its corresponding type declarations.",
+    "expanded.tsx:4:26: error TS2307: Cannot find module '@/components/ui/textarea' or its corresponding type declarations.",
+    "expanded.tsx:5:24: error TS2307: Cannot find module '@/components/ui/button' or its corresponding type declarations.",
+    "expanded.tsx:6:26: error TS2307: Cannot find module '@/components/ui/checkbox' or its corresponding type declarations.",
+    "expanded.tsx:7:79: error TS2307: Cannot find module '@/components/ui/select' or its corresponding type declarations.",
+    "expanded.tsx:64:17: error TS7006: Parameter 'event' implicitly has an 'any' type.",
+    "expanded.tsx:225:115: error TS2339: Property 'itemId' does not exist on type '{ itemId: string; noteId: string; } | { skipped: true; }'.",
+    "expanded.tsx:231:37: error TS2339: Property 'itemId' does not exist on type '{ itemId: string; noteId: string; } | { skipped: true; }'.",
+    "expanded.tsx:231:65: error TS2339: Property 'noteId' does not exist on type '{ itemId: string; noteId: string; } | { skipped: true; }'.",
+    "expanded.tsx:304:34: error TS2322: Type '\"destructive\"' is not assignable to type 'Tone | undefined'.",
+    "expanded.tsx:369:31: error TS7006: Parameter 'event' implicitly has an 'any' type.",
+    "expanded.tsx:416:33: error TS7006: Parameter 'event' implicitly has an 'any' type.",
+    "expanded.tsx:431:33: error TS7006: Parameter 'event' implicitly has an 'any' type.",
+    "expanded.tsx:453:33: error TS7006: Parameter 'event' implicitly has an 'any' type.",
+    "expanded.tsx:472:33: error TS7006: Parameter 'event' implicitly has an 'any' type.",
+    "expanded.tsx:480:40: error TS7006: Parameter 'checked' implicitly has an 'any' type.",
+    "expanded.tsx:661:107: error TS7006: Parameter 'event' implicitly has an 'any' type.",
+    "expanded.tsx:662:124: error TS7006: Parameter 'event' implicitly has an 'any' type."
+  ]
+}

@@ -1,8 +1,49 @@
 {
-  "schemaVersion": 2,
   "version": "0.1.0",
+  "providers": {
+    "dsh-worka-wecom": {
+      "range": "^0.1.0",
+      "source": "https://github.com/kllilizxc/dsh-worka-wecom/tree/c4b06f4b138cf2ab54a34262104a7df4764ed08f/releases/wecom/0.1.0/any"
+    }
+  },
+  "schemaVersion": 2,
   "name": "企业微信 (WeCom)",
   "scenarios": "查看已授权的企业微信应用事件与会话摘要，按来源证据追加待办。",
-  "icon": { "type": "emoji", "value": "💬" },
-  "files": ["model.ts", "actions.ts", "view.tsx", "compact.tsx", "expanded.tsx", "preview.json"]
+  "icon": {
+    "type": "emoji",
+    "value": "💬"
+  },
+  "files": [
+    "actions.ts",
+    "compact.tsx",
+    "expanded.tsx",
+    "follow-up.ts",
+    "model.ts",
+    "package.json",
+    "preview.json",
+    "view.tsx",
+    ".gitattributes",
+    "worka-prebuilt/contract/references/types/model.d.ts",
+    "worka-prebuilt/contract/references/types/follow-up.d.ts",
+    "worka-prebuilt/contract/references/types/expanded.d.ts",
+    "worka-prebuilt/contract/references/types/view.d.ts",
+    "worka-prebuilt/contract/references/types/compact.d.ts",
+    "worka-prebuilt/contract/references/types/actions.d.ts",
+    "worka-prebuilt/contract/references/api.d.ts",
+    "worka-prebuilt/contract/manifest.json",
+    "worka-prebuilt/zod-config.mjs",
+    "worka-prebuilt/index.html",
+    "worka-prebuilt/entry-gybsj9jx.js",
+    "worka-prebuilt/entry-bundle.js",
+    "worka-prebuilt/view-runtime-57ccjbv6.js",
+    "worka-prebuilt/view-runtime.mjs",
+    "worka-prebuilt/entry-3yswaws9.js",
+    "worka-prebuilt/entry-bundle.tailwind.css",
+    "worka-prebuilt/compact-szq09t9y.js",
+    "worka-prebuilt/actions.mjs",
+    "worka-prebuilt/view-3b8z98hv.js",
+    "worka-prebuilt/expanded-36vd2978.js",
+    "worka-prebuilt/.gitignore",
+    "worka-prebuilt/manifest.json"
+  ]
 }

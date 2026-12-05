@@ -1,0 +1,6 @@
+
+# Worka publication: keep all verified artifacts in Git.
+!*
+!*/
+!/**
+.DS_Store
